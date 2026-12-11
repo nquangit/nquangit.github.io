@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Neovault on nquangit - Pentester</title><link>https://nquangit.io.vn/tags/neovault/</link><description>Recent content from nquangit - Pentester</description><generator>Hugo</generator><language>en</language><managingEditor>nquang.it.04@gmail.com (nquangit)</managingEditor><webMaster>nquang.it.04@gmail.com (nquangit)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Mon, 28 Jul 2025 01:00:00 +0700</lastBuildDate><atom:link href="https://nquangit.io.vn/tags/neovault/index.xml" rel="self" type="application/rss+xml"/><item><title>NeoVault</title><link>https://nquangit.io.vn/post/htb/labs/neovault/</link><pubDate>Mon, 28 Jul 2025 01:00:00 +0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/htb/labs/neovault/</guid><description>
+&lt;h1&gt;NeoVault&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          NeoVault
+19th Jul 2025
+Difficulty: VERY EASY
+Challenge Author(s): lordrukie
+Successfully Pwned NeoVault
+nquangit has successfully completed and pwned this challenge on Hack The Box.
+Hack The Box
+Description Neovault is a trusted banking app for fund transfers and downloading transaction history. You&amp;rsquo;re invited to explore the app, find potential vulnerabilities, and uncover the hidden flag within.
+Solution Enumeration Enumeration is the first step in our journey to find the flag.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-07-28 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-07-28&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>htb</category><category>hackthebox</category><category>web</category><category>writeup</category></item></channel></rss>

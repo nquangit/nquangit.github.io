@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Editor on nquangit - Pentester</title><link>https://nquangit.io.vn/tags/editor/</link><description>Recent content from nquangit - Pentester</description><generator>Hugo</generator><language>en</language><managingEditor>nquang.it.04@gmail.com (nquangit)</managingEditor><webMaster>nquang.it.04@gmail.com (nquangit)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Tue, 05 Aug 2025 01:00:00 +0700</lastBuildDate><atom:link href="https://nquangit.io.vn/tags/editor/index.xml" rel="self" type="application/rss+xml"/><item><title>HTB Editor</title><link>https://nquangit.io.vn/post/htb/machines/editor/</link><pubDate>Tue, 05 Aug 2025 01:00:00 +0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/htb/machines/editor/</guid><description>
+&lt;h1&gt;HTB Editor&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          Editor
+2nd Aug 2025
+Difficulty: Easy
+Machine Author(s): kavigihan &amp;amp; TheCyberGeek
+Successfully Pwned Editor
+nquangit has successfully completed and pwned this machine on Hack The Box.
+Hack The Box
+Machine Information None.
+Enumeration Every journey begins with a single step, and every attack starts by gathering as much information as possible about the target. As the ancient maxim goes, &amp;ldquo;Know your enemy and know yourself, and in a hundred battles you will never be defeated.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-08-05 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-08-05&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>htb</category><category>hackthebox</category><category>machine</category><category>writeup</category><category>editor</category><category>seasonal</category></item></channel></rss>

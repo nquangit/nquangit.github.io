@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Web on nquangit - Pentester</title><link>https://nquangit.io.vn/categories/web/</link><description>Recent content from nquangit - Pentester</description><generator>Hugo</generator><language>en</language><managingEditor>nquang.it.04@gmail.com (nquangit)</managingEditor><webMaster>nquang.it.04@gmail.com (nquangit)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Wed, 30 Jul 2025 01:00:00 +0700</lastBuildDate><atom:link href="https://nquangit.io.vn/categories/web/index.xml" rel="self" type="application/rss+xml"/><item><title>CitiSmart</title><link>https://nquangit.io.vn/post/htb/labs/citismart/</link><pubDate>Wed, 30 Jul 2025 01:00:00 +0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/htb/labs/citismart/</guid><description>
+&lt;h1&gt;CitiSmart&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          CitiSmart
+19th Jul 2025
+Difficulty: EASY
+Challenge Author(s): lordrukie
+Successfully Pwned CitiSmart
+nquangit has successfully completed and pwned this challenge on Hack The Box.
+Hack The Box
+Description Citismart is an innovative Smart City monitoring platform aimed at detecting anomalies in public sector operations. We invite you to explore the application for any potential vulnerabilities and uncover the hidden flag within its depths.
+Enumeration Application Manual Inspection Always my first step is to manually inspect the application with a browser through BurpSuite for capturing requests, responses and activities.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-07-30 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-07-30&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>htb</category><category>hackthebox</category><category>web</category><category>writeup</category></item><item><title>NeoVault</title><link>https://nquangit.io.vn/post/htb/labs/neovault/</link><pubDate>Mon, 28 Jul 2025 01:00:00 +0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/htb/labs/neovault/</guid><description>
+&lt;h1&gt;NeoVault&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          NeoVault
+19th Jul 2025
+Difficulty: VERY EASY
+Challenge Author(s): lordrukie
+Successfully Pwned NeoVault
+nquangit has successfully completed and pwned this challenge on Hack The Box.
+Hack The Box
+Description Neovault is a trusted banking app for fund transfers and downloading transaction history. You&amp;rsquo;re invited to explore the app, find potential vulnerabilities, and uncover the hidden flag within.
+Solution Enumeration Enumeration is the first step in our journey to find the flag.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-07-28 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-07-28&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>htb</category><category>hackthebox</category><category>web</category><category>writeup</category></item><item><title>Web Write Up - GPN CTF 2025</title><link>https://nquangit.io.vn/post/ctf/write-up/web---gpn-ctf-2025/</link><pubDate>Sat, 21 Jun 2025 15:49:52 +0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/ctf/write-up/web---gpn-ctf-2025/</guid><description>
+&lt;h1&gt;Web Write Up - GPN CTF 2025&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          [Image Contest] This challenge isn&amp;rsquo;t have source code, but it has a web service that allows users to submit images. It&amp;rsquo;s a simple PHP application, so that the goal might be to submit an PHP shell file that can be executed on the server to read the flag.
+Challenge Description You have technicians here, making noise, they are not artists because no one has submitted any art yet. Which is exactly what you need to do: submit a banger image and win the flag.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-06-21 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-06-21&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>web</category><category>writeup</category><category>ctf</category></item><item><title>NexusSeven</title><link>https://nquangit.io.vn/post/htb/labs/nexusseven/</link><pubDate>Fri, 20 Jun 2025 11:41:00 +0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/htb/labs/nexusseven/</guid><description>
+&lt;h1&gt;NexusSeven&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          NexusSeven
+24th May 2025
+Difficulty: Easy
+Prepared By: Unknown
+Challenge Author(s): leanthedev
+Successfully Pwned NexusSeven
+nquangit has successfully completed and pwned this challenge on Hack The Box.
+Hack The Box
+CHALLENGE DESCRIPTION Our agents have given you access to a compromised Nexus Seven panel instance from the opposition group, your goal is to extract hidden info from the system running the spying software.
+SOLUTION Overview After downloading the challenge’s source code, we find that it’s a fairly straightforward web service implemented in C.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-06-20 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-06-20&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>htb</category><category>hackthebox</category><category>web</category></item><item><title>Flag Command</title><link>https://nquangit.io.vn/post/htb/labs/flag-command/</link><pubDate>Tue, 17 Jun 2025 16:20:26 +0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/htb/labs/flag-command/</guid><description>
+&lt;h1&gt;Flag Command&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          Flag Command
+22nd April 2022
+Difficulty: Very Easy
+Prepared By: w3th4nds
+Challenge Author(s): Xclow3n
+Successfully Pwned Flag Command
+nquangit has successfully completed and pwned this challenge on Hack The Box.
+Hack The Box
+Today, let&amp;rsquo;s engage with the Hack The Box online category wargame, Flag Command! By choosing the Web category in the challenge filter of Hack The Box Labs, you can find Flag Command. In terms of difficulty, it is rated as extremely easy.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-06-17 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-06-17&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>htb</category><category>hackthebox</category><category>web</category></item><item><title>Port Swigger - SQL Injection</title><link>https://nquangit.io.vn/post/port-swigger/sqli/</link><pubDate>Fri, 13 Jun 2025 01:00:00 -0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/port-swigger/sqli/</guid><description>
+&lt;h1&gt;Port Swigger - SQL Injection&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          What is SQL injection (SQLi)? SQL injection (SQLi) is a web security vulnerability that allows an attacker to interfere with the queries that an application makes to its database. This can allow an attacker to view data that they are not normally able to retrieve. This might include data that belongs to other users, or any other data that the application can access. In many cases, an attacker can modify or delete this data, causing persistent changes to the application&amp;rsquo;s content or behavior.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-06-13 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-06-13&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>web</category><category>port-swigger</category><category>sql</category><category>injection</category></item><item><title>FIA Cybersus CTF 2025 Web Write up</title><link>https://nquangit.io.vn/post/fia/fia-cybersus-2025/</link><pubDate>Tue, 10 Jun 2025 05:00:00 -0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/fia/fia-cybersus-2025/</guid><description>
+&lt;h1&gt;FIA Cybersus CTF 2025 Web Write up&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          NOTE: This will be a brief write-up, so we will get straight to the heart of the matter without going into too much detail.
+Frontier Guardian Description: Come play and choose a hero to save the galaxy! Explore planets and fight aliens in this exciting space adventure.
+Author: Kahang
+First, we will access the application and perform some function - click on some character to find out what the application does.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-06-10 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-06-10&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>writeup</category><category>FIA</category><category>web</category></item><item><title>The Ultimate Black Box Penetration Testing Guide: A Comprehensive Methodology</title><link>https://nquangit.io.vn/post/pentest/blackbox/</link><pubDate>Tue, 10 Jun 2025 02:00:00 -0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/pentest/blackbox/</guid><description>
+&lt;h1&gt;The Ultimate Black Box Penetration Testing Guide: A Comprehensive Methodology&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          Before diving into the technical aspects, it&amp;rsquo;s important to understand that Black Box penetration testing represents one of the most realistic security assessment approaches available today. This methodology simulates genuine external attacks by limiting the tester&amp;rsquo;s initial knowledge to only what&amp;rsquo;s publicly available, creating an authentic evaluation of your external security posture.
+Overview of Black Box Penetration Testing Understanding Black Box vs. Grey Box vs. White Box Approaches Black Box penetration testing represents a specific testing methodology where ethical hackers operate with minimal information about the target system.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-06-10 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-06-10&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>pentest</category><category>web</category><category>security</category><category>tool</category><category>blackbox</category></item><item><title>Plockchain: Automation with Raw Request Tool</title><link>https://nquangit.io.vn/post/pentest/plockchain/</link><pubDate>Tue, 10 Jun 2025 01:00:00 -0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/pentest/plockchain/</guid><description>
+&lt;h1&gt;Plockchain: Automation with Raw Request Tool&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          Introduction: Hello everyone in the information security community!
+In the never-ending battle against security vulnerabilities, sending and managing a large volume of HTTP requests is a daily task for pentesters like us. From API testing, fuzzing parameters, to replaying complex attack scenarios, all require precision and efficiency.
+We have many tools to help, but sometimes their “smartness” limits low-level fine-grained control. Have you ever been annoyed when a tool automatically adds headers, encodes data in a way you don’t want, or simply doesn’t allow you to send exactly the same raw request you captured with Wireshark or Burp Suite?
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2025-06-10 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2025-06-10&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>pentest</category><category>web</category><category>security</category><category>tool</category></item><item><title>FIA Summer CTF Web Write up</title><link>https://nquangit.io.vn/post/fia/summer-ctf-2023/</link><pubDate>Sun, 14 May 2023 11:00:00 -0700</pubDate><author>nquang.it.04@gmail.com (nquangit)</author><guid>https://nquangit.io.vn/post/fia/summer-ctf-2023/</guid><description>
+&lt;h1&gt;FIA Summer CTF Web Write up&lt;/h1&gt;&lt;p&gt;Author: nquangit(nquang.it.04@gmail.com)&lt;/p&gt;
+        
+          Still Vulnerable Description: I came across a web app for bookshelves on picoctf2023 that had a security bug, which I managed to fix. However, despite my efforts, my site is still vulnerable and has been hacked. Can you assist me in identifying the vulnerability?
+1. Analysis the problem This web application is derived from picoctf2023 and it had a security problem. The author try to fix it but it still vulnerable.
+        
+        &lt;hr&gt;&lt;p&gt;Published on 2023-05-14 at &lt;a href='https://nquangit.io.vn/'&gt;nquangit - Pentester&lt;/a&gt;, last modified on 2023-05-14&lt;/p&gt;&lt;p&gt;All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!&lt;/p&gt;</description><category>writeup</category><category>web</category><category>FIA</category></item></channel></rss>
